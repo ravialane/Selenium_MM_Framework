@@ -1,0 +1,10 @@
+2024-05-21 11:39:56 INFO  BaseTest:35 - Initializing driver
+2024-05-21 12:19:58 INFO  DriverFactory:22 - Instantiating driver based on target type
+2024-05-21 12:19:58 INFO  BrowserFactory:21 - Creating respective browser manager object based on browser type
+2024-05-21 12:20:07 INFO  BaseTest:35 - Maximizing window
+2024-05-21 12:23:08 INFO  TestListener:23 - OnTestFailure: Getting test name
+2024-05-21 12:23:08 INFO  ScreenshotUtil:39 - Getting current date and time
+2024-05-21 12:23:08 INFO  ScreenshotUtil:48 - Create unique screenshot file with: test name, current date and time
+2024-05-21 12:26:08 INFO  TestListener:23 - OnTestFailure: Getting test name
+2024-05-21 12:26:08 INFO  ScreenshotUtil:39 - Getting current date and time
+2024-05-21 12:26:08 INFO  ScreenshotUtil:48 - Create unique screenshot file with: test name, current date and time

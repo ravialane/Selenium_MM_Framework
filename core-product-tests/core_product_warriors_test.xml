@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+<suite name="Core_Product_Warriors">
+    <listeners>
+        <listener class-name="org.veeva.selenium.listeners.TestListener"></listener>
+    </listeners>
+    <test name="warrior_shop_tests">
+        <classes>
+            <class name="tests.WarriorsShopMensTest"/>
+            <class name="tests.WarriorsNewsAndFeaturesTest"/>
+        </classes>
+    </test>
+</suite>

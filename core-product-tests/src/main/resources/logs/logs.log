@@ -1,0 +1,58 @@
+2024-05-21 22:48:36 INFO  DriverFactory:37 - Instantiating driver based on target type
+2024-05-21 22:48:36 DEBUG DriverFactory:40 - local instance is being created
+2024-05-21 22:48:36 DEBUG DriverFactory:55 - Creating and returning local driver
+2024-05-21 22:48:36 DEBUG DriverFactory:40 - local instance is being created
+2024-05-21 22:48:36 DEBUG DriverFactory:55 - Creating and returning local driver
+2024-05-21 22:48:36 INFO  BrowserFactory:30 - Creating respective browser manager object based on browser type
+2024-05-21 22:48:36 INFO  BrowserFactory:30 - Creating respective browser manager object based on browser type
+2024-05-21 22:48:36 DEBUG ChromeDriverManager:31 - Inside ChromeDriverManager: createDriver
+2024-05-21 22:48:36 DEBUG ChromeDriverManager:31 - Inside ChromeDriverManager: createDriver
+2024-05-21 22:48:36 DEBUG ChromeDriverManager:41 - Inside ChromeDriverManager: setting-up options
+2024-05-21 22:48:36 DEBUG ChromeDriverManager:41 - Inside ChromeDriverManager: setting-up options
+2024-05-21 22:48:41 INFO  BaseTest:53 - Maximizing window
+2024-05-21 22:48:41 INFO  BaseTest:53 - Maximizing window
+2024-05-21 22:48:41 DEBUG BaseTest:55 - Before Test Thread ID: 25
+2024-05-21 22:48:41 DEBUG BaseTest:55 - Before Test Thread ID: 26
+2024-05-21 22:48:41 DEBUG WarriorsShopMensTest:43 - Navigating to Warriors home page
+2024-05-21 22:48:41 DEBUG WarriorsShopMensTest:28 - Navigating to Warriors home page
+2024-05-21 22:48:41 DEBUG BasePage:36 - Initializing fluentWait
+2024-05-21 22:48:41 DEBUG BasePage:36 - Initializing fluentWait
+2024-05-21 22:48:41 DEBUG WarriorsHomePage:48 - navigating to warriors home page
+2024-05-21 22:48:41 DEBUG WarriorsHomePage:48 - navigating to warriors home page
+2024-05-21 22:48:45 DEBUG WarriorsShopMensTest:46 - Capturing currentWarriors home page window handle
+2024-05-21 22:48:45 DEBUG WarriorsShopMensTest:49 - Navigating to Shop Men's page
+2024-05-21 22:48:45 DEBUG WarriorsHomePage:63 - Waiting for shop navigation menu
+2024-05-21 22:50:01 DEBUG WarriorsShopMensTest:31 - Navigating to News and Features under ... menu
+2024-05-21 22:50:01 DEBUG WarriorsHomePage:102 - Waiting for ... menu to be visible
+2024-05-21 22:50:02 DEBUG WarriorsHomePage:66 - Closing Presale ticket dialog if present
+2024-05-21 22:50:02 DEBUG WarriorsHomePage:82 - Waiting for Presale ticket dialog
+2024-05-21 22:50:02 DEBUG WarriorsHomePage:106 - Closing Presale ticket dialog if present
+2024-05-21 22:50:02 DEBUG WarriorsHomePage:82 - Waiting for Presale ticket dialog
+2024-05-21 22:50:02 DEBUG WarriorsHomePage:84 - If Presale ticket dialog present -> close it
+2024-05-21 22:50:02 DEBUG WarriorsHomePage:84 - If Presale ticket dialog present -> close it
+2024-05-21 22:50:02 DEBUG WarriorsHomePage:109 - Moving to ... menu element until its clickable
+2024-05-21 22:50:02 DEBUG WarriorsHomePage:69 - Moving to Shop menu element and waiting for Men's dropdown
+2024-05-21 22:50:03 DEBUG WarriorsHomePage:113 - Moving to ... and click
+2024-05-21 22:50:03 DEBUG WarriorsHomePage:73 - Clicking on Men's dropdown
+2024-05-21 22:50:03 DEBUG BasePage:36 - Initializing fluentWait
+2024-05-21 22:50:03 DEBUG WarriorsShopMensTest:52 - Switching to newly opened Shop Men's page window
+2024-05-21 22:50:03 DEBUG WarriorsShopMensTest:60 - Shop Men's page: Validating Men's filter selected by default
+2024-05-21 22:50:03 DEBUG WarriorsShopMensPage:91 - Waiting until Men's filter selection to be visible
+2024-05-21 22:50:06 DEBUG BasePage:36 - Initializing fluentWait
+2024-05-21 22:50:09 DEBUG WarriorsShopMensTest:63 - Shop Men's page: selecting Jackets filter and validating filter selection
+2024-05-21 22:50:09 DEBUG WarriorsShopMensPage:99 - Waiting until Jackets radio button filter to be visible
+2024-05-21 22:50:13 DEBUG WarriorsShopMensPage:102 - Select/Click Jackets radio button filter
+2024-05-21 22:50:16 DEBUG WarriorsShopMensPage:105 - Waiting until Jackets filter selection to be visible
+2024-05-21 22:50:16 DEBUG WarriorsShopMensTest:66 - Shop Men's page: Getting all Jackets title, price and Top seller info across pagination
+2024-05-21 22:50:16 DEBUG NewsAndFeaturesPage:48 - Getting and returning count of total video section
+2024-05-21 22:50:16 INFO  WarriorsShopMensTest:34 - Total number of Videos Feeds: 23
+2024-05-21 22:50:16 DEBUG NewsAndFeaturesPage:57 - Getting and returning count of video sections >3d
+2024-05-21 22:50:18 INFO  WarriorsShopMensTest:35 - Number of videos feeds those are present in the page >= 3d: 19
+2024-05-21 22:50:18 DEBUG BaseTest:67 - Terminating driver
+2024-05-21 22:50:18 DEBUG BaseTest:69 - After Test Thread ID: 26
+2024-05-21 22:50:18 DEBUG BaseTest:71 - Driver terminated
+2024-05-21 22:50:30 INFO  FileUtil:28 - Getting current date and time
+2024-05-21 22:50:30 INFO  FileUtil:37 - Create unique screenshot file with: test name, current date and time
+2024-05-21 22:50:30 DEBUG BaseTest:67 - Terminating driver
+2024-05-21 22:50:30 DEBUG BaseTest:69 - After Test Thread ID: 25
+2024-05-21 22:50:30 DEBUG BaseTest:71 - Driver terminated
